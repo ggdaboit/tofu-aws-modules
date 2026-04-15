@@ -1,7 +1,7 @@
 data "aws_caller_identity" "current" {}
 
 locals {
-  current_account_id     = data.aws_caller_identity.current.account_id
+  current_account_id       = data.aws_caller_identity.current.account_id
   network_route53_role_arn = "arn:aws:iam::${var.domain_account_id}:role/${var.domain_account_role_name}"
 
   # Zone name maps
